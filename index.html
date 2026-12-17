@@ -1,0 +1,552 @@
+﻿<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SpaCorti — demo di lavoro</title>
+  <meta name="description" content="SpaCorti: dare una seconda possibilità agli archetti fuori misura di Rustichella." data-i18n-content="page.desc">
+  <meta name="theme-color" content="#f5efe3">
+  <link rel="icon" href="logo.webp" type="image/webp">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+  <a class="skip" href="#contenuto" data-i18n="skip">Vai al contenuto</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#topo">
+        <img src="logo.webp" alt="" width="32" height="32">
+        <span>SpaCorti</span>
+      </a>
+
+      <nav class="nav" aria-label="Sezioni" data-i18n-aria="nav.label">
+        <a href="#problema" data-i18n="nav.problem">Problema</a>
+        <a href="#come" data-i18n="nav.how">Come funziona</a>
+        <a href="#calcolatore" data-i18n="nav.calc">Calcolatore</a>
+        <a href="#confezione" data-i18n="nav.pack">Confezione</a>
+        <a href="#ricetta" data-i18n="nav.recipe">Ricetta</a>
+      </nav>
+
+      <div class="lang" role="group" aria-label="Lingua" data-i18n-aria="lang.group">
+        <button type="button" data-lang-btn="it" aria-pressed="true">IT</button>
+        <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="topo" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="hero-eyebrow" data-i18n="hero.eyebrow">Rustichella · ITS Smart Academy</p>
+
+        <h1 class="hero-title" id="hero-title">
+          <span class="hero-word">Spa<span class="hero-word-accent">Corti</span></span>
+        </h1>
+
+        <p class="hero-lead" data-i18n="hero.lead">Dare una seconda possibilità alla forma della pasta non giusta.</p>
+
+        <ul class="chips">
+          <li data-i18n="hero.chip1">Archetti fuori misura</li>
+          <li data-i18n="hero.chip2">250 g · 500 g · 1 kg</li>
+          <li data-i18n="hero.chip3">Etichetta IT / EN</li>
+        </ul>
+
+        <div class="hero-actions">
+          <a class="btn solid" href="#calcolatore" data-i18n="hero.cta1">Dimensiona la prova</a>
+          <a class="btn ghost" href="#confezione" data-i18n="hero.cta2">Guarda la confezione</a>
+        </div>
+      </div>
+
+      <div class="hero-mark">
+        <svg class="hero-art" viewBox="0 0 240 240" aria-hidden="true" focusable="false">
+          <circle cx="120" cy="120" r="106" fill="none" stroke="currentColor" stroke-opacity=".16" stroke-width="1"/>
+          <circle cx="120" cy="120" r="84" fill="none" stroke="currentColor" stroke-opacity=".1" stroke-width="1"/>
+          <circle cx="120" cy="120" r="62" fill="none" stroke="currentColor" stroke-opacity=".07" stroke-width="1"/>
+        </svg>
+        <img class="hero-logo" src="logo.webp" alt="Logo SpaCorti"
+             width="1024" height="1024" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <main class="wrap" id="contenuto">
+
+    <section class="card section intro" id="problema" aria-labelledby="problema-title">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker" data-i18n="prob.kicker">Il problema</p>
+          <h2 id="problema-title" data-i18n="prob.title">La forma sbagliata, non la pasta sbagliata</h2>
+        </div>
+      </div>
+
+      <div class="intro-grid">
+        <div>
+          <p class="lead-p" data-i18n="prob.body">
+            In produzione restano archetti fuori misura: pasta buona, forma irregolare.
+            Oggi finiscono scartati o venduti a poco, perché nessuna confezione standard li accetta.
+          </p>
+          <p class="note" data-i18n="prob.note">
+            Nello scenario di lavoro: 20 kg al giorno. Il campione del progetto è di 2 kg per gruppo.
+          </p>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <strong data-i18n="prob.stat1">20 kg</strong>
+            <span data-i18n="prob.stat1label">al giorno, scenario di lavoro</span>
+          </div>
+          <div class="stat">
+            <strong data-i18n="prob.stat2">2 kg</strong>
+            <span data-i18n="prob.stat2label">campione reale per gruppo</span>
+          </div>
+          <p class="fine" data-i18n="prob.disclaimer">Dati e quantità sono da confermare con Rustichella.</p>
+        </div>
+      </div>
+
+      <svg class="arch-line" viewBox="0 0 540 44" aria-hidden="true" focusable="false">
+        <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round">
+          <path d="M4 36V24a14 14 0 0 1 28 0v12"/>
+          <path d="M64 36V24a14 14 0 0 1 28 0v12"/>
+          <path d="M124 36V24a14 14 0 0 1 28 0v12"/>
+          <path d="M184 36V24a14 14 0 0 1 28 0v12" transform="rotate(-9 198 30)"/>
+          <path d="M244 36V24a14 14 0 0 1 28 0v12"/>
+          <path d="M304 36V24a14 14 0 0 1 28 0v12"/>
+          <path d="M364 36V24a14 14 0 0 1 28 0v12"/>
+          <path d="M424 36V24a14 14 0 0 1 28 0v12"/>
+          <path d="M484 36V24a14 14 0 0 1 28 0v12"/>
+        </g>
+      </svg>
+    </section>
+
+    <section class="card section steps" id="come" aria-labelledby="come-title">
+      <p class="section-kicker" data-i18n="how.kicker">Come funziona</p>
+      <h2 id="come-title" data-i18n="how.title">Dallo scarto alla confezione</h2>
+
+      <ol class="step-list">
+        <li class="step">
+          <span class="step-num" aria-hidden="true">01</span>
+          <h3 data-i18n="how.s1t">Raccolta</h3>
+          <p data-i18n="how.s1b">Gli archetti fuori misura vengono separati e pesati, non buttati.</p>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">02</span>
+          <h3 data-i18n="how.s2t">Selezione</h3>
+          <p data-i18n="how.s2b">Controllo visivo: forma irregolare ma pasta integra. Quello che non passa resta fuori.</p>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">03</span>
+          <h3 data-i18n="how.s3t">Confezione</h3>
+          <p data-i18n="how.s3b">Formati da 250 g, 500 g e 1 kg, con etichetta bilingue e ricetta nella pagina.</p>
+        </li>
+      </ol>
+
+      <p class="scope" data-i18n="how.scope">
+        Prima versione: nessuna nuova linea di produzione. Solo selezione, confezione e ricetta.
+      </p>
+    </section>
+
+    <section class="card section calc" id="calcolatore" aria-labelledby="calc-title">
+      <div class="calc-head">
+        <div>
+          <p class="section-kicker" data-i18n="calc.kicker">Dimensiona la prova</p>
+          <h2 id="calc-title" data-i18n="calc.title">Calcolatore</h2>
+        </div>
+        <p class="calc-sub" data-i18n="calc.sub">
+          Muovi i chili e scegli il formato. Il risultato è un calcolo, non una previsione di vendite.
+        </p>
+      </div>
+
+      <div class="calc-grid">
+        <div>
+          <div class="field">
+            <label for="kg">
+              <span data-i18n="calc.kg">Kg di archetti disponibili</span>
+              <output id="kg-out" for="kg">20 kg</output>
+            </label>
+            <input id="kg" type="range" min="1" max="100" step="0.1" value="20"
+                   aria-describedby="kg-help">
+            <small id="kg-help" class="help" data-i18n="calc.kghelp">
+              Scenario di lavoro: 20 kg al giorno. Il campione del progetto è di 2 kg per gruppo.
+            </small>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="pack" data-i18n="calc.pack">Formato</label>
+              <select id="pack">
+                <option value="250" selected>250 g</option>
+                <option value="500">500 g</option>
+                <option value="1000">1 kg</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="price" data-i18n="calc.price">Prezzo ipotetico (€)</label>
+              <input id="price" type="text" inputmode="decimal" placeholder="es. 3,50"
+                     data-i18n-placeholder="calc.priceph"
+                     aria-describedby="price-help">
+              <small id="price-help" class="help">Facoltativo. Il ricavo è un'ipotesi, non un margine.</small>
+            </div>
+          </div>
+
+          <div class="calc-actions">
+            <button type="button" id="reset" class="btn ghost" data-i18n="calc.reset">Ripristina 20 kg / 250 g</button>
+          </div>
+        </div>
+
+        <div class="results">
+          <div class="result main">
+            <span data-i18n="calc.packs">Confezioni intere</span>
+            <strong id="packs">80</strong>
+          </div>
+          <div class="result">
+            <span data-i18n="calc.remainder">Fuori dalle confezioni</span>
+            <strong id="remainder">0 g</strong>
+          </div>
+          <div class="result">
+            <span data-i18n="calc.gross">Ricavo lordo d'ipotesi</span>
+            <strong id="gross">—</strong>
+          </div>
+        </div>
+      </div>
+
+      <p id="summary" class="summary" role="status"></p>
+
+      <noscript>
+        <p class="noscript" data-i18n="calc.noscript">
+          Il calcolatore e la lettura vocale hanno bisogno di JavaScript: aprilo in un browser normale, anche senza internet.
+        </p>
+      </noscript>
+    </section>
+
+    <section class="card section pack-section" id="confezione" aria-labelledby="pack-title">
+      <div class="section-head pack-head">
+        <div>
+          <p class="section-kicker" data-i18n="pack.kicker">La confezione</p>
+          <h2 id="pack-title" data-i18n="pack.title">Etichetta bilingue</h2>
+          <p class="section-sub" data-i18n="pack.sub">
+            Fronte per lo scaffale, retro per chi cucina. Gira la confezione e guarda entrambi i lati.
+          </p>
+        </div>
+
+        <button type="button" class="btn" id="flip" aria-pressed="false">
+          <span id="flip-label" data-i18n="pack.flip">Gira la confezione</span>
+        </button>
+      </div>
+
+      <div class="pack-stage">
+        <div class="pack" id="pack-object" data-face="front">
+          <div class="pack-face pack-front">
+            <span class="crimp" aria-hidden="true"></span>
+            <p class="pack-eyebrow">Rustichella · Pasta di semola</p>
+            <p class="pack-title">Spa<em>Corti</em></p>
+            <p class="pack-name">Archetti <span>little arches</span></p>
+
+            <div class="pack-window" aria-hidden="true">
+              <span class="pack-window-label">250 g</span>
+            </div>
+
+            <p class="pack-type">Pasta di semola di grano duro<br>Durum wheat semolina pasta</p>
+            <div class="pack-seal" aria-hidden="true">Forma irregolare<br>Uneven shape</div>
+          </div>
+
+          <div class="pack-face pack-back" aria-hidden="true">
+            <span class="crimp" aria-hidden="true"></span>
+            <p class="pack-title small">Spa<em>Corti</em></p>
+
+            <div class="pack-back-body">
+              <div>
+                <p class="pack-label">Ingredienti / Ingredients</p>
+                <p>Semola di grano duro, acqua.<br>Durum wheat semolina, water.</p>
+              </div>
+              <div>
+                <p class="pack-label">Cottura / Cooking</p>
+                <p>9 minuti / 9 minutes</p>
+              </div>
+              <div>
+                <p class="pack-label">Conservazione / Storage</p>
+                <p>Luogo fresco e asciutto<br>Cool and dry place</p>
+              </div>
+              <div>
+                <p class="pack-label">Ricetta / Recipe</p>
+                <p>Scansiona il QR / Scan the QR</p>
+              </div>
+            </div>
+
+            <div class="pack-back-footer">
+              <img class="pack-back-logo" src="logo.webp" alt="Logo SpaCorti" width="58" height="58">
+              <svg class="pack-back-qr" viewBox="0 0 49 49" role="img" aria-label="Codice QR: apre il sito online sul telefono" focusable="false"><rect width="49" height="49" rx="2" fill="#fffdf8"/><path d="M4 4h7v1h-7zM13 4h2v1h-2zM16 4h1v1h-1zM19 4h1v1h-1zM23 4h1v1h-1zM25 4h3v1h-3zM29 4h2v1h-2zM33 4h2v1h-2zM38 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM12 5h2v1h-2zM15 5h1v1h-1zM18 5h1v1h-1zM21 5h2v1h-2zM24 5h2v1h-2zM29 5h1v1h-1zM32 5h5v1h-5zM38 5h1v1h-1zM44 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM13 6h1v1h-1zM21 6h1v1h-1zM24 6h3v1h-3zM29 6h1v1h-1zM32 6h1v1h-1zM35 6h2v1h-2zM38 6h1v1h-1zM40 6h3v1h-3zM44 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h8v1h-8zM22 7h2v1h-2zM25 7h1v1h-1zM29 7h1v1h-1zM33 7h1v1h-1zM35 7h2v1h-2zM38 7h1v1h-1zM40 7h3v1h-3zM44 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h3v1h-3zM17 8h2v1h-2zM22 8h3v1h-3zM26 8h3v1h-3zM32 8h2v1h-2zM35 8h2v1h-2zM38 8h1v1h-1zM40 8h3v1h-3zM44 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM13 9h1v1h-1zM15 9h1v1h-1zM17 9h1v1h-1zM21 9h5v1h-5zM29 9h1v1h-1zM34 9h1v1h-1zM36 9h1v1h-1zM38 9h1v1h-1zM44 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h1v1h-1zM32 10h1v1h-1zM34 10h1v1h-1zM36 10h1v1h-1zM38 10h7v1h-7zM12 11h1v1h-1zM14 11h1v1h-1zM16 11h2v1h-2zM19 11h1v1h-1zM23 11h3v1h-3zM28 11h4v1h-4zM35 11h2v1h-2zM5 12h1v1h-1zM7 12h4v1h-4zM12 12h5v1h-5zM19 12h3v1h-3zM25 12h4v1h-4zM30 12h2v1h-2zM33 12h1v1h-1zM37 12h2v1h-2zM40 12h2v1h-2zM43 12h1v1h-1zM5 13h2v1h-2zM12 13h1v1h-1zM15 13h3v1h-3zM19 13h2v1h-2zM22 13h1v1h-1zM24 13h5v1h-5zM30 13h2v1h-2zM33 13h3v1h-3zM37 13h1v1h-1zM39 13h2v1h-2zM4 14h1v1h-1zM6 14h1v1h-1zM8 14h4v1h-4zM13 14h3v1h-3zM18 14h1v1h-1zM21 14h2v1h-2zM25 14h1v1h-1zM28 14h6v1h-6zM37 14h2v1h-2zM42 14h1v1h-1zM4 15h1v1h-1zM7 15h1v1h-1zM11 15h1v1h-1zM15 15h1v1h-1zM19 15h1v1h-1zM22 15h1v1h-1zM26 15h1v1h-1zM30 15h2v1h-2zM33 15h1v1h-1zM35 15h2v1h-2zM38 15h1v1h-1zM41 15h1v1h-1zM44 15h1v1h-1zM4 16h3v1h-3zM9 16h2v1h-2zM12 16h1v1h-1zM14 16h1v1h-1zM17 16h4v1h-4zM22 16h4v1h-4zM27 16h1v1h-1zM36 16h1v1h-1zM38 16h2v1h-2zM44 16h1v1h-1zM4 17h2v1h-2zM7 17h3v1h-3zM12 17h3v1h-3zM16 17h1v1h-1zM18 17h1v1h-1zM21 17h2v1h-2zM24 17h3v1h-3zM28 17h1v1h-1zM30 17h3v1h-3zM34 17h1v1h-1zM36 17h5v1h-5zM43 17h2v1h-2zM5 18h1v1h-1zM9 18h5v1h-5zM18 18h1v1h-1zM20 18h4v1h-4zM26 18h1v1h-1zM30 18h2v1h-2zM34 18h2v1h-2zM37 18h4v1h-4zM42 18h1v1h-1zM44 18h1v1h-1zM4 19h3v1h-3zM8 19h1v1h-1zM12 19h3v1h-3zM18 19h2v1h-2zM23 19h1v1h-1zM26 19h1v1h-1zM28 19h1v1h-1zM37 19h1v1h-1zM39 19h4v1h-4zM5 20h1v1h-1zM7 20h1v1h-1zM10 20h2v1h-2zM13 20h5v1h-5zM20 20h2v1h-2zM26 20h4v1h-4zM31 20h1v1h-1zM35 20h3v1h-3zM43 20h1v1h-1zM5 21h2v1h-2zM9 21h1v1h-1zM11 21h1v1h-1zM14 21h1v1h-1zM16 21h1v1h-1zM18 21h3v1h-3zM24 21h1v1h-1zM26 21h1v1h-1zM31 21h1v1h-1zM33 21h1v1h-1zM35 21h3v1h-3zM40 21h1v1h-1zM42 21h1v1h-1zM5 22h3v1h-3zM9 22h3v1h-3zM13 22h1v1h-1zM15 22h6v1h-6zM22 22h3v1h-3zM27 22h1v1h-1zM29 22h1v1h-1zM31 22h2v1h-2zM34 22h7v1h-7zM42 22h1v1h-1zM44 22h1v1h-1zM5 23h1v1h-1zM7 23h1v1h-1zM9 23h1v1h-1zM11 23h1v1h-1zM16 23h5v1h-5zM24 23h2v1h-2zM28 23h5v1h-5zM34 23h1v1h-1zM37 23h1v1h-1zM40 23h1v1h-1zM42 23h2v1h-2zM4 24h1v1h-1zM8 24h5v1h-5zM14 24h2v1h-2zM18 24h1v1h-1zM22 24h4v1h-4zM27 24h1v1h-1zM30 24h1v1h-1zM33 24h1v1h-1zM35 24h2v1h-2zM38 24h1v1h-1zM41 24h3v1h-3zM4 25h1v1h-1zM6 25h1v1h-1zM9 25h1v1h-1zM13 25h2v1h-2zM16 25h1v1h-1zM18 25h1v1h-1zM20 25h2v1h-2zM23 25h5v1h-5zM30 25h2v1h-2zM33 25h3v1h-3zM37 25h1v1h-1zM39 25h4v1h-4zM5 26h1v1h-1zM9 26h4v1h-4zM14 26h1v1h-1zM17 26h1v1h-1zM20 26h2v1h-2zM26 26h3v1h-3zM31 26h2v1h-2zM36 26h1v1h-1zM39 26h1v1h-1zM41 26h2v1h-2zM4 27h3v1h-3zM9 27h1v1h-1zM13 27h5v1h-5zM19 27h2v1h-2zM22 27h2v1h-2zM32 27h2v1h-2zM36 27h3v1h-3zM41 27h1v1h-1zM44 27h1v1h-1zM4 28h4v1h-4zM10 28h3v1h-3zM14 28h1v1h-1zM16 28h1v1h-1zM23 28h1v1h-1zM28 28h1v1h-1zM30 28h3v1h-3zM36 28h1v1h-1zM38 28h2v1h-2zM43 28h1v1h-1zM4 29h1v1h-1zM6 29h4v1h-4zM11 29h2v1h-2zM15 29h3v1h-3zM20 29h1v1h-1zM24 29h2v1h-2zM27 29h1v1h-1zM29 29h4v1h-4zM34 29h1v1h-1zM36 29h1v1h-1zM38 29h3v1h-3zM42 29h1v1h-1zM44 29h1v1h-1zM4 30h3v1h-3zM8 30h3v1h-3zM13 30h2v1h-2zM16 30h5v1h-5zM22 30h1v1h-1zM29 30h3v1h-3zM33 30h1v1h-1zM35 30h2v1h-2zM38 30h1v1h-1zM40 30h2v1h-2zM44 30h1v1h-1zM4 31h1v1h-1zM6 31h1v1h-1zM11 31h1v1h-1zM15 31h6v1h-6zM23 31h2v1h-2zM26 31h2v1h-2zM31 31h2v1h-2zM35 31h1v1h-1zM38 31h2v1h-2zM41 31h2v1h-2zM4 32h1v1h-1zM7 32h1v1h-1zM9 32h2v1h-2zM12 32h2v1h-2zM15 32h1v1h-1zM17 32h4v1h-4zM23 32h1v1h-1zM25 32h2v1h-2zM28 32h2v1h-2zM31 32h1v1h-1zM35 32h2v1h-2zM39 32h1v1h-1zM41 32h1v1h-1zM44 32h1v1h-1zM4 33h1v1h-1zM8 33h1v1h-1zM11 33h8v1h-8zM21 33h2v1h-2zM24 33h1v1h-1zM27 33h1v1h-1zM29 33h3v1h-3zM33 33h4v1h-4zM40 33h4v1h-4zM4 34h2v1h-2zM7 34h1v1h-1zM9 34h3v1h-3zM14 34h1v1h-1zM16 34h2v1h-2zM20 34h4v1h-4zM25 34h2v1h-2zM28 34h2v1h-2zM31 34h1v1h-1zM34 34h2v1h-2zM37 34h1v1h-1zM40 34h2v1h-2zM44 34h1v1h-1zM4 35h5v1h-5zM13 35h1v1h-1zM18 35h4v1h-4zM26 35h2v1h-2zM29 35h1v1h-1zM31 35h1v1h-1zM34 35h2v1h-2zM38 35h2v1h-2zM41 35h2v1h-2zM4 36h2v1h-2zM7 36h1v1h-1zM9 36h3v1h-3zM13 36h1v1h-1zM15 36h1v1h-1zM17 36h2v1h-2zM20 36h1v1h-1zM23 36h2v1h-2zM26 36h3v1h-3zM31 36h3v1h-3zM36 36h7v1h-7zM44 36h1v1h-1zM12 37h1v1h-1zM14 37h1v1h-1zM16 37h1v1h-1zM18 37h1v1h-1zM21 37h2v1h-2zM27 37h1v1h-1zM30 37h5v1h-5zM36 37h1v1h-1zM40 37h1v1h-1zM42 37h1v1h-1zM4 38h7v1h-7zM13 38h1v1h-1zM15 38h1v1h-1zM18 38h4v1h-4zM24 38h4v1h-4zM30 38h7v1h-7zM38 38h1v1h-1zM40 38h2v1h-2zM4 39h1v1h-1zM10 39h1v1h-1zM12 39h5v1h-5zM18 39h2v1h-2zM21 39h3v1h-3zM26 39h1v1h-1zM30 39h1v1h-1zM33 39h1v1h-1zM35 39h2v1h-2zM40 39h2v1h-2zM4 40h1v1h-1zM6 40h3v1h-3zM10 40h1v1h-1zM12 40h1v1h-1zM14 40h3v1h-3zM18 40h1v1h-1zM20 40h2v1h-2zM23 40h2v1h-2zM26 40h1v1h-1zM28 40h5v1h-5zM35 40h7v1h-7zM4 41h1v1h-1zM6 41h3v1h-3zM10 41h1v1h-1zM12 41h2v1h-2zM16 41h3v1h-3zM22 41h3v1h-3zM26 41h3v1h-3zM30 41h7v1h-7zM39 41h1v1h-1zM41 41h1v1h-1zM4 42h1v1h-1zM6 42h3v1h-3zM10 42h1v1h-1zM19 42h2v1h-2zM23 42h1v1h-1zM25 42h1v1h-1zM29 42h5v1h-5zM37 42h1v1h-1zM39 42h3v1h-3zM44 42h1v1h-1zM4 43h1v1h-1zM10 43h1v1h-1zM12 43h2v1h-2zM15 43h1v1h-1zM17 43h1v1h-1zM20 43h1v1h-1zM22 43h2v1h-2zM27 43h2v1h-2zM34 43h1v1h-1zM38 43h1v1h-1zM40 43h1v1h-1zM42 43h1v1h-1zM44 43h1v1h-1zM4 44h7v1h-7zM14 44h8v1h-8zM26 44h4v1h-4zM35 44h4v1h-4zM40 44h1v1h-1z" fill="#20382c"/></svg>
+            </div>
+
+            <p class="pack-made">Prodotto in Italia · Made in Italy<br><span>Rustichella</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="qr-box">
+        <div class="qr-code" id="pack-qr">
+          <svg class="pack-qr-svg" viewBox="0 0 49 49" role="img" aria-label="Codice QR: apre il sito online sul telefono" focusable="false"><rect width="49" height="49" rx="2" fill="#fffdf8"/><path d="M4 4h7v1h-7zM13 4h2v1h-2zM16 4h1v1h-1zM19 4h1v1h-1zM23 4h1v1h-1zM25 4h3v1h-3zM29 4h2v1h-2zM33 4h2v1h-2zM38 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM12 5h2v1h-2zM15 5h1v1h-1zM18 5h1v1h-1zM21 5h2v1h-2zM24 5h2v1h-2zM29 5h1v1h-1zM32 5h5v1h-5zM38 5h1v1h-1zM44 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM13 6h1v1h-1zM21 6h1v1h-1zM24 6h3v1h-3zM29 6h1v1h-1zM32 6h1v1h-1zM35 6h2v1h-2zM38 6h1v1h-1zM40 6h3v1h-3zM44 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h8v1h-8zM22 7h2v1h-2zM25 7h1v1h-1zM29 7h1v1h-1zM33 7h1v1h-1zM35 7h2v1h-2zM38 7h1v1h-1zM40 7h3v1h-3zM44 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h3v1h-3zM17 8h2v1h-2zM22 8h3v1h-3zM26 8h3v1h-3zM32 8h2v1h-2zM35 8h2v1h-2zM38 8h1v1h-1zM40 8h3v1h-3zM44 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM13 9h1v1h-1zM15 9h1v1h-1zM17 9h1v1h-1zM21 9h5v1h-5zM29 9h1v1h-1zM34 9h1v1h-1zM36 9h1v1h-1zM38 9h1v1h-1zM44 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h1v1h-1zM32 10h1v1h-1zM34 10h1v1h-1zM36 10h1v1h-1zM38 10h7v1h-7zM12 11h1v1h-1zM14 11h1v1h-1zM16 11h2v1h-2zM19 11h1v1h-1zM23 11h3v1h-3zM28 11h4v1h-4zM35 11h2v1h-2zM5 12h1v1h-1zM7 12h4v1h-4zM12 12h5v1h-5zM19 12h3v1h-3zM25 12h4v1h-4zM30 12h2v1h-2zM33 12h1v1h-1zM37 12h2v1h-2zM40 12h2v1h-2zM43 12h1v1h-1zM5 13h2v1h-2zM12 13h1v1h-1zM15 13h3v1h-3zM19 13h2v1h-2zM22 13h1v1h-1zM24 13h5v1h-5zM30 13h2v1h-2zM33 13h3v1h-3zM37 13h1v1h-1zM39 13h2v1h-2zM4 14h1v1h-1zM6 14h1v1h-1zM8 14h4v1h-4zM13 14h3v1h-3zM18 14h1v1h-1zM21 14h2v1h-2zM25 14h1v1h-1zM28 14h6v1h-6zM37 14h2v1h-2zM42 14h1v1h-1zM4 15h1v1h-1zM7 15h1v1h-1zM11 15h1v1h-1zM15 15h1v1h-1zM19 15h1v1h-1zM22 15h1v1h-1zM26 15h1v1h-1zM30 15h2v1h-2zM33 15h1v1h-1zM35 15h2v1h-2zM38 15h1v1h-1zM41 15h1v1h-1zM44 15h1v1h-1zM4 16h3v1h-3zM9 16h2v1h-2zM12 16h1v1h-1zM14 16h1v1h-1zM17 16h4v1h-4zM22 16h4v1h-4zM27 16h1v1h-1zM36 16h1v1h-1zM38 16h2v1h-2zM44 16h1v1h-1zM4 17h2v1h-2zM7 17h3v1h-3zM12 17h3v1h-3zM16 17h1v1h-1zM18 17h1v1h-1zM21 17h2v1h-2zM24 17h3v1h-3zM28 17h1v1h-1zM30 17h3v1h-3zM34 17h1v1h-1zM36 17h5v1h-5zM43 17h2v1h-2zM5 18h1v1h-1zM9 18h5v1h-5zM18 18h1v1h-1zM20 18h4v1h-4zM26 18h1v1h-1zM30 18h2v1h-2zM34 18h2v1h-2zM37 18h4v1h-4zM42 18h1v1h-1zM44 18h1v1h-1zM4 19h3v1h-3zM8 19h1v1h-1zM12 19h3v1h-3zM18 19h2v1h-2zM23 19h1v1h-1zM26 19h1v1h-1zM28 19h1v1h-1zM37 19h1v1h-1zM39 19h4v1h-4zM5 20h1v1h-1zM7 20h1v1h-1zM10 20h2v1h-2zM13 20h5v1h-5zM20 20h2v1h-2zM26 20h4v1h-4zM31 20h1v1h-1zM35 20h3v1h-3zM43 20h1v1h-1zM5 21h2v1h-2zM9 21h1v1h-1zM11 21h1v1h-1zM14 21h1v1h-1zM16 21h1v1h-1zM18 21h3v1h-3zM24 21h1v1h-1zM26 21h1v1h-1zM31 21h1v1h-1zM33 21h1v1h-1zM35 21h3v1h-3zM40 21h1v1h-1zM42 21h1v1h-1zM5 22h3v1h-3zM9 22h3v1h-3zM13 22h1v1h-1zM15 22h6v1h-6zM22 22h3v1h-3zM27 22h1v1h-1zM29 22h1v1h-1zM31 22h2v1h-2zM34 22h7v1h-7zM42 22h1v1h-1zM44 22h1v1h-1zM5 23h1v1h-1zM7 23h1v1h-1zM9 23h1v1h-1zM11 23h1v1h-1zM16 23h5v1h-5zM24 23h2v1h-2zM28 23h5v1h-5zM34 23h1v1h-1zM37 23h1v1h-1zM40 23h1v1h-1zM42 23h2v1h-2zM4 24h1v1h-1zM8 24h5v1h-5zM14 24h2v1h-2zM18 24h1v1h-1zM22 24h4v1h-4zM27 24h1v1h-1zM30 24h1v1h-1zM33 24h1v1h-1zM35 24h2v1h-2zM38 24h1v1h-1zM41 24h3v1h-3zM4 25h1v1h-1zM6 25h1v1h-1zM9 25h1v1h-1zM13 25h2v1h-2zM16 25h1v1h-1zM18 25h1v1h-1zM20 25h2v1h-2zM23 25h5v1h-5zM30 25h2v1h-2zM33 25h3v1h-3zM37 25h1v1h-1zM39 25h4v1h-4zM5 26h1v1h-1zM9 26h4v1h-4zM14 26h1v1h-1zM17 26h1v1h-1zM20 26h2v1h-2zM26 26h3v1h-3zM31 26h2v1h-2zM36 26h1v1h-1zM39 26h1v1h-1zM41 26h2v1h-2zM4 27h3v1h-3zM9 27h1v1h-1zM13 27h5v1h-5zM19 27h2v1h-2zM22 27h2v1h-2zM32 27h2v1h-2zM36 27h3v1h-3zM41 27h1v1h-1zM44 27h1v1h-1zM4 28h4v1h-4zM10 28h3v1h-3zM14 28h1v1h-1zM16 28h1v1h-1zM23 28h1v1h-1zM28 28h1v1h-1zM30 28h3v1h-3zM36 28h1v1h-1zM38 28h2v1h-2zM43 28h1v1h-1zM4 29h1v1h-1zM6 29h4v1h-4zM11 29h2v1h-2zM15 29h3v1h-3zM20 29h1v1h-1zM24 29h2v1h-2zM27 29h1v1h-1zM29 29h4v1h-4zM34 29h1v1h-1zM36 29h1v1h-1zM38 29h3v1h-3zM42 29h1v1h-1zM44 29h1v1h-1zM4 30h3v1h-3zM8 30h3v1h-3zM13 30h2v1h-2zM16 30h5v1h-5zM22 30h1v1h-1zM29 30h3v1h-3zM33 30h1v1h-1zM35 30h2v1h-2zM38 30h1v1h-1zM40 30h2v1h-2zM44 30h1v1h-1zM4 31h1v1h-1zM6 31h1v1h-1zM11 31h1v1h-1zM15 31h6v1h-6zM23 31h2v1h-2zM26 31h2v1h-2zM31 31h2v1h-2zM35 31h1v1h-1zM38 31h2v1h-2zM41 31h2v1h-2zM4 32h1v1h-1zM7 32h1v1h-1zM9 32h2v1h-2zM12 32h2v1h-2zM15 32h1v1h-1zM17 32h4v1h-4zM23 32h1v1h-1zM25 32h2v1h-2zM28 32h2v1h-2zM31 32h1v1h-1zM35 32h2v1h-2zM39 32h1v1h-1zM41 32h1v1h-1zM44 32h1v1h-1zM4 33h1v1h-1zM8 33h1v1h-1zM11 33h8v1h-8zM21 33h2v1h-2zM24 33h1v1h-1zM27 33h1v1h-1zM29 33h3v1h-3zM33 33h4v1h-4zM40 33h4v1h-4zM4 34h2v1h-2zM7 34h1v1h-1zM9 34h3v1h-3zM14 34h1v1h-1zM16 34h2v1h-2zM20 34h4v1h-4zM25 34h2v1h-2zM28 34h2v1h-2zM31 34h1v1h-1zM34 34h2v1h-2zM37 34h1v1h-1zM40 34h2v1h-2zM44 34h1v1h-1zM4 35h5v1h-5zM13 35h1v1h-1zM18 35h4v1h-4zM26 35h2v1h-2zM29 35h1v1h-1zM31 35h1v1h-1zM34 35h2v1h-2zM38 35h2v1h-2zM41 35h2v1h-2zM4 36h2v1h-2zM7 36h1v1h-1zM9 36h3v1h-3zM13 36h1v1h-1zM15 36h1v1h-1zM17 36h2v1h-2zM20 36h1v1h-1zM23 36h2v1h-2zM26 36h3v1h-3zM31 36h3v1h-3zM36 36h7v1h-7zM44 36h1v1h-1zM12 37h1v1h-1zM14 37h1v1h-1zM16 37h1v1h-1zM18 37h1v1h-1zM21 37h2v1h-2zM27 37h1v1h-1zM30 37h5v1h-5zM36 37h1v1h-1zM40 37h1v1h-1zM42 37h1v1h-1zM4 38h7v1h-7zM13 38h1v1h-1zM15 38h1v1h-1zM18 38h4v1h-4zM24 38h4v1h-4zM30 38h7v1h-7zM38 38h1v1h-1zM40 38h2v1h-2zM4 39h1v1h-1zM10 39h1v1h-1zM12 39h5v1h-5zM18 39h2v1h-2zM21 39h3v1h-3zM26 39h1v1h-1zM30 39h1v1h-1zM33 39h1v1h-1zM35 39h2v1h-2zM40 39h2v1h-2zM4 40h1v1h-1zM6 40h3v1h-3zM10 40h1v1h-1zM12 40h1v1h-1zM14 40h3v1h-3zM18 40h1v1h-1zM20 40h2v1h-2zM23 40h2v1h-2zM26 40h1v1h-1zM28 40h5v1h-5zM35 40h7v1h-7zM4 41h1v1h-1zM6 41h3v1h-3zM10 41h1v1h-1zM12 41h2v1h-2zM16 41h3v1h-3zM22 41h3v1h-3zM26 41h3v1h-3zM30 41h7v1h-7zM39 41h1v1h-1zM41 41h1v1h-1zM4 42h1v1h-1zM6 42h3v1h-3zM10 42h1v1h-1zM19 42h2v1h-2zM23 42h1v1h-1zM25 42h1v1h-1zM29 42h5v1h-5zM37 42h1v1h-1zM39 42h3v1h-3zM44 42h1v1h-1zM4 43h1v1h-1zM10 43h1v1h-1zM12 43h2v1h-2zM15 43h1v1h-1zM17 43h1v1h-1zM20 43h1v1h-1zM22 43h2v1h-2zM27 43h2v1h-2zM34 43h1v1h-1zM38 43h1v1h-1zM40 43h1v1h-1zM42 43h1v1h-1zM44 43h1v1h-1zM4 44h7v1h-7zM14 44h8v1h-8zM26 44h4v1h-4zM35 44h4v1h-4zM40 44h1v1h-1z" fill="#20382c"/></svg>
+        </div>
+        <div class="qr-copy">
+          <p class="qr-title" data-i18n="qr.title">Sul telefono, subito</p>
+          <p class="qr-body" data-i18n="qr.body">
+            Inquadra il codice: si apre il nostro sito online direttamente sulla ricetta. Funziona da qualsiasi rete.
+          </p>
+          <a class="btn" href="#ricetta" data-i18n="qr.open">Apri la ricetta qui</a>
+          <p class="fine" data-i18n="qr.caption">Link pubblico temporaneo per la demo: funziona finché il PC resta acceso.</p>
+        </div>
+      </div>
+
+      <p class="fine center" data-i18n="pack.caption">
+        Etichetta dimostrativa: ingredienti e tempi sono da confermare con l'azienda.
+      </p>
+    </section>
+
+    <section class="card section recipe" id="ricetta" aria-labelledby="recipe-title">
+      <p class="section-kicker" data-i18n="rec.kicker">Dal pacco alla tavola</p>
+      <h2 id="recipe-title" data-i18n="rec.title">Archetti al pomodoro e basilico</h2>
+      <p class="section-sub" data-i18n="rec.sub">
+        La ricetta sta nella pagina: si apre dal pacco, senza app e senza connessione.
+      </p>
+
+      <div class="tts-box">
+        <div class="tts-main">
+          <button type="button" class="btn solid" id="tts-all" data-i18n="tts.all">Leggi tutta la ricetta</button>
+          <button type="button" class="btn" id="tts-stop" data-i18n="tts.stop" disabled>Ferma la lettura</button>
+        </div>
+
+        <div class="tts-voice" role="group" aria-label="Voce di lettura" data-i18n-aria="tts.group">
+          <span class="tts-voice-label" data-i18n="tts.voice">Voce</span>
+          <button type="button" class="tts-voice-btn" data-voice="female" aria-pressed="true">
+            <span data-i18n="tts.female">Femminile</span>
+          </button>
+          <button type="button" class="tts-voice-btn" data-voice="male" aria-pressed="false">
+            <span data-i18n="tts.male">Maschile</span>
+          </button>
+        </div>
+
+        <p class="tts-status" id="tts-status" role="status" data-i18n="tts.ready">Lettura vocale pronta.</p>
+      </div>
+
+      <details class="recipe-box" open>
+        <summary>
+          <span class="sum-main" data-i18n="rec.dish">Archetti al pomodoro e basilico</span>
+          <span class="fine" data-i18n="rec.meta">4 persone · 25 min</span>
+        </summary>
+
+        <div class="recipe-interactive">
+          <div class="rec-toolbar">
+            <div class="rec-progress-wrap" aria-live="polite">
+              <div class="rec-progress-head">
+                <span class="rec-progress-label" data-i18n="rec.progress">Avanzamento preparazione</span>
+                <strong id="rec-progress-text">0 / 4 passaggi</strong>
+              </div>
+              <div class="rec-progress-track">
+                <div class="rec-progress-fill" id="rec-progress-fill"></div>
+              </div>
+            </div>
+
+            <div class="rec-mode-switch" role="group" aria-label="Modalità di visualizzazione ricetta" data-i18n-aria="rec.modeGroup">
+              <button type="button" class="rec-mode-btn" data-rec-mode="all" aria-pressed="true" data-i18n="rec.modeAll">Tutti i passi</button>
+              <button type="button" class="rec-mode-btn" data-rec-mode="focus" aria-pressed="false" data-i18n="rec.modeFocus">Passo per passo</button>
+            </div>
+          </div>
+
+          <div class="rec-ingredients-box">
+            <h3 data-i18n="rec.ingTitle">Ingredienti (per 4 persone)</h3>
+            <ul class="ingredients">
+              <li data-i18n="rec.ing1">250 g di archetti SpaCorti</li>
+              <li data-i18n="rec.ing2">400 g di pomodori maturi</li>
+              <li data-i18n="rec.ing3">1 spicchio d'aglio</li>
+              <li data-i18n="rec.ing4">4 cucchiai d'olio extravergine</li>
+              <li data-i18n="rec.ing5">Basilico fresco</li>
+              <li data-i18n="rec.ing6">Sale grosso</li>
+            </ul>
+            <p class="rec-note" data-i18n="rec.prep">
+              Prima di iniziare: taglia i pomodori a dadini, sbuccia e schiaccia l’aglio, lava e asciuga il basilico.
+              Tieni tutto pronto: le cotture sono brevi.
+            </p>
+          </div>
+
+          <ol class="rec-steps-grid" id="rec-steps-list">
+            <li class="rec-step" data-step="1">
+              <div class="rec-step-top">
+                <span class="rec-step-badge" data-i18n="rec.badge1">Passo 1</span>
+                <label class="rec-check">
+                  <input type="checkbox" class="rec-step-cb">
+                  <span data-i18n="rec.done">Fatto</span>
+                </label>
+              </div>
+
+              <figure class="rec-illus" aria-hidden="true">
+                <svg viewBox="0 0 220 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path class="svg-steam" d="M82 34c0-7 6-9 6-16M110 30c0-7 6-9 6-16M138 34c0-7 6-9 6-16" stroke="#8a6426" stroke-width="2.2" stroke-linecap="round" opacity=".55"/>
+                  <rect x="64" y="46" width="92" height="58" rx="8" fill="#fffdf8" stroke="#2b241b" stroke-width="2.5"/>
+                  <path d="M52 56h12M156 56h12" stroke="#2b241b" stroke-width="3.5" stroke-linecap="round"/>
+                  <path d="M66 56c12-4 22 4 34 0s22 4 34 0 14 2 20 0v42a5 5 0 0 1-5 5H71a5 5 0 0 1-5-5V56z" fill="#d9ece2"/>
+                  <circle cx="88" cy="78" r="3.5" fill="#fffdf8"/>
+                  <circle cx="114" cy="70" r="4.5" fill="#fffdf8"/>
+                  <circle cx="132" cy="84" r="3" fill="#fffdf8"/>
+                  <path d="M126 18l14 14" stroke="#8a6426" stroke-width="2.5" stroke-linecap="round"/>
+                  <circle cx="118" cy="36" r="1.8" fill="#8a6426"/>
+                  <circle cx="123" cy="42" r="1.8" fill="#8a6426"/>
+                  <circle cx="114" cy="44" r="1.8" fill="#8a6426"/>
+                  <path d="M84 114c0-5 5-8 5-8s5 3 5 8a5 5 0 0 1-10 0zm21 0c0-5 5-8 5-8s5 3 5 8a5 5 0 0 1-10 0zm21 0c0-5 5-8 5-8s5 3 5 8a5 5 0 0 1-10 0z" fill="#c49a4a"/>
+                </svg>
+              </figure>
+
+              <p class="rec-step-text" data-i18n="rec.step1">Metti una pentola capiente con circa 2 litri di acqua sul fuoco. Quando l’acqua bolle, aggiungi una manciata di sale grosso: deve essere saporita, non troppo salata.</p>
+
+              <div class="rec-step-actions">
+                <button type="button" class="rec-read-btn" data-read-step="1" aria-label="Leggi il passaggio 1" data-i18n-aria="rec.read1">
+                  <span aria-hidden="true">🔊</span> <span data-i18n="rec.readShort">Leggi il passo</span>
+                </button>
+              </div>
+            </li>
+
+            <li class="rec-step" data-step="2">
+              <div class="rec-step-top">
+                <span class="rec-step-badge" data-i18n="rec.badge2">Passo 2</span>
+                <label class="rec-check">
+                  <input type="checkbox" class="rec-step-cb">
+                  <span data-i18n="rec.done">Fatto</span>
+                </label>
+              </div>
+
+              <figure class="rec-illus" aria-hidden="true">
+                <svg viewBox="0 0 220 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M52 72h92l-8 24a8 8 0 0 1-7.6 5.5H67.6A8 8 0 0 1 60 96l-8-24z" fill="#20382c" stroke="#2b241b" stroke-width="2.5"/>
+                  <path d="M144 74l36-10" stroke="#2b241b" stroke-width="4.5" stroke-linecap="round"/>
+                  <path d="M56 72h84" stroke="#c04832" stroke-width="5" stroke-linecap="round"/>
+                  <circle cx="78" cy="56" r="12" fill="#d95338" stroke="#2b241b" stroke-width="2"/>
+                  <path d="M78 44c-2-4-6-4-7-2m7 2c2-4 6-4 7-2" stroke="#3f6b52" stroke-width="2" stroke-linecap="round"/>
+                  <circle cx="105" cy="59" r="10" fill="#e0654c" stroke="#2b241b" stroke-width="2"/>
+                  <path d="M124 62c0-7 6-12 9-12 2 0 5 5 5 12 0 4-3 6-7 6s-7-2-7-6z" fill="#fffdf8" stroke="#8a6426" stroke-width="2"/>
+                  <path d="M84 114c0-5 5-8 5-8s5 3 5 8a5 5 0 0 1-10 0zm22 0c0-5 5-8 5-8s5 3 5 8a5 5 0 0 1-10 0z" fill="#c49a4a"/>
+                </svg>
+              </figure>
+
+              <p class="rec-step-text" data-i18n="rec.step2">Sbuccia lo spicchio d’aglio e schiaccialo. Scalda 4 cucchiai di olio extravergine in una padella a fuoco dolce, poi aggiungi l’aglio e fallo dorare piano. Unisci i pomodori tagliati a dadini, un pizzico di sale e cuoci 10 minuti, mescolando ogni tanto, finché il sugo si addensa.</p>
+
+              <div class="rec-step-actions">
+                <button type="button" class="rec-read-btn" data-read-step="2" aria-label="Leggi il passaggio 2" data-i18n-aria="rec.read2">
+                  <span aria-hidden="true">🔊</span> <span data-i18n="rec.readShort">Leggi il passo</span>
+                </button>
+              </div>
+
+              <div class="rec-timer" data-seconds="600">
+                <span class="rec-timer-display">10:00</span>
+                <button type="button" class="rec-timer-btn" data-action="toggle">Avvia timer</button>
+                <button type="button" class="rec-timer-btn ghost" data-action="reset" aria-label="Azzera timer 10 minuti">↺</button>
+              </div>
+            </li>
+
+            <li class="rec-step" data-step="3">
+              <div class="rec-step-top">
+                <span class="rec-step-badge" data-i18n="rec.badge3">Passo 3</span>
+                <label class="rec-check">
+                  <input type="checkbox" class="rec-step-cb">
+                  <span data-i18n="rec.done">Fatto</span>
+                </label>
+              </div>
+
+              <figure class="rec-illus" aria-hidden="true">
+                <svg viewBox="0 0 220 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M58 54h104c0 28-23 48-52 48S58 82 58 54z" fill="#fbf3e4" stroke="#2b241b" stroke-width="2.5"/>
+                  <path d="M48 54h124" stroke="#2b241b" stroke-width="3" stroke-linecap="round"/>
+                  <circle cx="90" cy="76" r="2" fill="#8a6426"/>
+                  <circle cx="110" cy="82" r="2" fill="#8a6426"/>
+                  <circle cx="130" cy="76" r="2" fill="#8a6426"/>
+                  <circle cx="100" cy="68" r="2" fill="#8a6426"/>
+                  <circle cx="120" cy="68" r="2" fill="#8a6426"/>
+                  <path d="M76 50a11 11 0 0 1 22 0" stroke="#d3ad6c" stroke-width="5.5" stroke-linecap="round"/>
+                  <path d="M98 46a13 13 0 0 1 26 0" stroke="#c49a4a" stroke-width="5.5" stroke-linecap="round"/>
+                  <path d="M122 50a10 10 0 0 1 20 0" stroke="#d3ad6c" stroke-width="5.5" stroke-linecap="round"/>
+                  <path d="M95 108v7M110 110v8M125 108v7" stroke="#3f6b52" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </figure>
+
+              <p class="rec-step-text" data-i18n="rec.step3">Butta gli archetti nell’acqua bollente e cuocili 9 minuti: inizia ad assaggiarli all’ottavo minuto, devono essere al dente. Scolali tenendo da parte un mestolo di acqua di cottura, versali nella padella con il sugo e manteca per 1 minuto a fuoco medio.</p>
+
+              <div class="rec-step-actions">
+                <button type="button" class="rec-read-btn" data-read-step="3" aria-label="Leggi il passaggio 3" data-i18n-aria="rec.read3">
+                  <span aria-hidden="true">🔊</span> <span data-i18n="rec.readShort">Leggi il passo</span>
+                </button>
+              </div>
+
+              <div class="rec-timer" data-seconds="540">
+                <span class="rec-timer-display">09:00</span>
+                <button type="button" class="rec-timer-btn" data-action="toggle">Avvia timer</button>
+                <button type="button" class="rec-timer-btn ghost" data-action="reset" aria-label="Azzera timer 9 minuti">↺</button>
+              </div>
+            </li>
+
+            <li class="rec-step" data-step="4">
+              <div class="rec-step-top">
+                <span class="rec-step-badge" data-i18n="rec.badge4">Passo 4</span>
+                <label class="rec-check">
+                  <input type="checkbox" class="rec-step-cb">
+                  <span data-i18n="rec.done">Fatto</span>
+                </label>
+              </div>
+
+              <figure class="rec-illus" aria-hidden="true">
+                <svg viewBox="0 0 220 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <ellipse cx="110" cy="92" rx="68" ry="18" fill="#fffdf8" stroke="#2b241b" stroke-width="2.5"/>
+                  <ellipse cx="110" cy="90" rx="48" ry="11" stroke="#e2d6c2" stroke-width="1.5"/>
+                  <path d="M78 86a12 12 0 0 1 24 0M98 83a13 13 0 0 1 26 0M118 86a11 11 0 0 1 22 0" stroke="#d95338" stroke-width="5.5" stroke-linecap="round"/>
+                  <path d="M110 74c-10-12-22-8-22-2s12 10 22 2z" fill="#3f6b52" stroke="#20382c" stroke-width="1.5"/>
+                  <path d="M110 74c10-12 22-8 22-2s-12 10-22 2z" fill="#4f8365" stroke="#20382c" stroke-width="1.5"/>
+                  <path d="M146 24l14 14-8 8-14-14 8-8z" fill="#e3bd72" stroke="#8a6426" stroke-width="2"/>
+                  <path d="M138 38c-12 10-18 22-20 34" stroke="#c49a4a" stroke-width="2.2" stroke-dasharray="4 3" stroke-linecap="round"/>
+                </svg>
+              </figure>
+
+              <p class="rec-step-text" data-i18n="rec.step4">Spegni il fuoco, togli l’aglio e completa con il basilico fresco spezzato a mano e un filo d’olio extravergine a crudo. Mescola delicatamente, assaggia e correggi il sale solo se serve. Servi subito, con un altro po’ di basilico sopra.</p>
+
+              <div class="rec-step-actions">
+                <button type="button" class="rec-read-btn" data-read-step="4" aria-label="Leggi il passaggio 4" data-i18n-aria="rec.read4">
+                  <span aria-hidden="true">🔊</span> <span data-i18n="rec.readShort">Leggi il passo</span>
+                </button>
+              </div>
+            </li>
+          </ol>
+
+          <div class="rec-focus-nav" id="rec-focus-nav" hidden>
+            <button type="button" class="btn ghost" id="rec-prev" data-i18n="rec.prev">← Precedente</button>
+            <span class="rec-focus-indicator" id="rec-focus-indicator">Passo 1 di 4</span>
+            <button type="button" class="btn solid" id="rec-next" data-i18n="rec.next">Successivo →</button>
+          </div>
+
+          <p class="tip" data-i18n="rec.tip">Se il sugo è troppo denso, aggiungi un mestolo dell’acqua di cottura tenuta da parte. Se è troppo liquido, cuoci ancora 1-2 minuti a fuoco vivo.</p>
+        </div>
+      </details>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <div class="foot-brand">
+        <img src="logo.webp" alt="" width="44" height="44" loading="lazy">
+        <div>
+          <p class="foot-name">SpaCorti</p>
+          <p class="foot-team" data-i18n="foot.team">Marinelli Diego, Piccoli Dennis, Braccio Alessandro</p>
+        </div>
+      </div>
+
+      <div class="foot-meta">
+        <p data-i18n="foot.note">Prima versione · Rustichella · novembre 2026</p>
+        <p class="fine" data-i18n="foot.offline">Demo offline: nessuna connessione richiesta.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="to-top" id="to-top" aria-label="Torna su" data-i18n-aria="top.toTop" hidden>
+    <span aria-hidden="true">↑</span>
+  </button>
+
+  <script src="index.js"></script>
+</body>
+</html>
+
